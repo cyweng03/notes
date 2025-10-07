@@ -1,6 +1,7 @@
 {
   "name": "notes",
   "version": "0.1.0",
+  "homepage": "https://cyweng03.github.io/notes",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
